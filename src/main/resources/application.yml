@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: langchain4j-order-query
+
+langchain4j:
+  open-ai:
+    api-key: "ollama"
+    base-url: http://localhost:11434/v1
+    model-name: gpt-oss:20b
+    temperature: 0.3
+    timeout: 60
+
+logging:
+  level:
+    dev.langchain4j: DEBUG
+    com.jiang: INFO
